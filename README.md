@@ -3,8 +3,9 @@
 
 This project focuses on analyzing online course data . Using Power BI, an interactive dashboard was developed to transform raw course data into actionable insights that can support strategic decisions related to course creation, instructor partnerships, content localization, and platform growth.
 
-The dataset contains information such as course categories, sub-categories, skills taught, instructors, ratings, views, course duration, languages, subtitles, and course types which is taken from kaggle.
-https://www.kaggle.com/datasets/khaledatef1/online-courses
+The dataset contains information such as course categories, sub-categories, skills taught, instructors, ratings, views, course duration, languages, subtitles, and course types which is taken from kaggle. You can find the dataset for this project here :  [Kaggle Online Courses Dataset](https://www.kaggle.com/datasets/khaledatef1/online-courses)
+
+
 
 # Dashboards
 <img width="967" height="758" alt="image" src="https://github.com/user-attachments/assets/f304cbc2-35fb-4112-8a14-7cfd977e7c8c" />
